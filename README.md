@@ -1,4 +1,4 @@
-<h1 align="center">👋 Eu sou a Yasmym</h1>
+<h1 align="center">👋 Eu sou a Mymym</h1>
 
 <p align="center">
   <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Cute Cat" width="150">
