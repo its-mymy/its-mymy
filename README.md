@@ -18,7 +18,7 @@ Construo projetos digitais que unem tecnologia, criatividade e comunidades.
 
 Sou formada em **Ciência da Computação** e desenvolvo projetos principalmente voltados para **Front-end**, com interesse crescente em **Back-end, Python e Análise de Dados**.
 
-Atualmente, estou me preparando para uma **pós-graduação em Análise de Dados** e estudando Python para ampliar minha atuação no desenvolvimento de sistemas e aplicações.
+Atualmente, estou me preparando para uma **pós-graduação em Análise de Dados** e estudando Kotlin para ampliar minha atuação no desenvolvimento de sistemas e aplicações.
 
 Além da programação, sou criadora da **Casa dos MBTIs**, uma comunidade de tipologias voltada para **autoconhecimento, autoanálise e estudo de personalidade**.
 
